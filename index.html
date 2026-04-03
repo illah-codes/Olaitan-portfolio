@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olaitan - Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Olaitan<span>.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Olaitan Adedokun</h1>
+            <p class="hero-title">Web Developer &amp; Designer</p>
+            <p class="hero-description">I build beautiful, responsive websites and web applications with a passion for clean code and great user experiences.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/IMG_8357.JPG" alt="Ola - Profile Photo">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/IMG_8357.JPG" alt="Ola working">
+                </div>
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm a passionate web developer based in Lagos, Nigeria. I specialize in creating modern, responsive websites and web applications that deliver exceptional user experiences.</p>
+                    <p>With a strong foundation in HTML, CSS, and JavaScript, I bring ideas to life through clean, efficient code. I'm constantly learning and exploring new technologies to stay at the forefront of web development.</p>
+                    <div class="about-details">
+                        <div class="detail">
+                            <strong>Name:</strong>
+                            <span>Olaitan Adedokun</span>
+                        </div>
+                        <div class="detail">
+                            <strong>Email:</strong>
+                            <span>brodaillah@gmail.com</span>
+                        </div>
+                        <div class="detail">
+                            <strong>Location:</strong>
+                            <span>Lagos, Nigeria</span>
+                        </div>
+                        <div class="detail">
+                            <strong>Availability:</strong>
+                            <span>Open to opportunities</span>
+                        </div>
+                    </div>
+                    <a href="Olaitan Adedokun CV.pdf" download class="btn btn-primary">Download CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">&#60;/&#62;</div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">#</div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">G</div>
+                    <h3>Git</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="section-container">
+            <h2 class="section-title">My Portfolio</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="app">Applications</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <img src="images/digit-demo.png" alt="Digit Demo Website">
+                    <div class="portfolio-overlay">
+                        <h3>Digit Demo</h3>
+                        <p>A modern website template with clean design and great user experience</p>
+                        <a href="https://illah-codes.github.io/Digit-Demo/" target="_blank" class="portfolio-link">View Project</a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <img src="images/startup-landing.png" alt="Start-up Landing Page">
+                    <div class="portfolio-overlay">
+                        <h3>Start-up Landing Page</h3>
+                        <p>A sleek startup landing page to introduce projects quickly and effectively</p>
+                        <a href="https://illah-codes.github.io/Start-up/" target="_blank" class="portfolio-link">View Project</a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="app">
+                    <img src="images/lg-qams.png" alt="LG QAMS">
+                    <div class="portfolio-overlay">
+                        <h3>LG QAMS</h3>
+                        <p>QR Code Attendance Management System for local government</p>
+                        <a href="https://lg-qams.vercel.app/" target="_blank" class="portfolio-link">View Project</a>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="app">
+                    <img src="images/calculator.png" alt="Simple Calculator">
+                    <div class="portfolio-overlay">
+                        <h3>Simple Calculator</h3>
+                        <p>A clean, functional calculator built with HTML, CSS & JavaScript</p>
+                        <a href="https://illah-codes.github.io/Calculator/calculator.html" target="_blank" class="portfolio-link">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="section-container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">Some moments with friends and family</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/IMG_4587.JPG" alt="With friends">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_6304.JPG" alt="Vibe portrait">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_0875.JPG" alt="Outdoor shot">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_8859.JPG" alt="Christmas celebration">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_3174.JPG" alt="Portrait">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/IMG_7204.JPG" alt="Fun moment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#10094;</button>
+        <button class="lightbox-next" id="lightboxNext">&#10095;</button>
+        <img src="" alt="" id="lightboxImg" class="lightbox-img">
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">&#9993;</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>brodaillah@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">&#9742;</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 80280637662</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">&#9872;</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/illah-codes" target="_blank" class="social-link" aria-label="GitHub">GH</a>
+                        <a href="https://www.linkedin.com/in/olaitan-adedokun-8029643a0" target="_blank" class="social-link" aria-label="LinkedIn">LI</a>
+                        <a href="https://twitter.com/illah_codes" target="_blank" class="social-link" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Olaitan Adedokun All rights reserved.</p>
+            <a href="#hero" class="back-to-top" id="backToTop">&#8679;</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

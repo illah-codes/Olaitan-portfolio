@@ -47,28 +47,6 @@ window.addEventListener('scroll', function () {
     });
 });
 
-// ==================== Skill Bar Animation ====================
-var skillBars = document.querySelectorAll('.skill-progress');
-var skillsSection = document.getElementById('skills');
-var skillsAnimated = false;
-
-function animateSkills() {
-    if (skillsAnimated) return;
-
-    var sectionPos = skillsSection.getBoundingClientRect().top;
-    var screenPos = window.innerHeight / 1.3;
-
-    if (sectionPos < screenPos) {
-        skillBars.forEach(function (bar) {
-            var width = bar.getAttribute('data-width');
-            bar.style.width = width + '%';
-        });
-        skillsAnimated = true;
-    }
-}
-
-window.addEventListener('scroll', animateSkills);
-
 // ==================== Portfolio Filter ====================
 var filterBtns = document.querySelectorAll('.filter-btn');
 var portfolioItems = document.querySelectorAll('.portfolio-item');
@@ -144,7 +122,7 @@ function closeLightbox() {
 }
 
 // ==================== Scroll Fade-In Animation ====================
-var fadeElements = document.querySelectorAll('.skill-card, .portfolio-item, .gallery-item, .contact-item');
+var fadeElements = document.querySelectorAll('.portfolio-item, .gallery-item, .contact-item');
 
 fadeElements.forEach(function (el) {
     el.classList.add('fade-in');
